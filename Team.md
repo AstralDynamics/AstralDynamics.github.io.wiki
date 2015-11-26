@@ -3,6 +3,7 @@ The team list and meta data is maintained inside `_config.yml`.
 Each member has the following available options.
 
 ```yaml
+john:
   # your full name (shows up when you were the author of a post)
   name: Jonathon Bobson
   # the short version of your name (e.g. dan, liam or rishabh)
