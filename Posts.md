@@ -23,6 +23,7 @@ title: Your Full Post Title
 
 This lets jekyll know the proper title and that it should use the `post` template.
 
+The rest of the file will be the main body of the post, where you will write your markdown content.
 
 [1]: http://prose.io
 [2]: https://github.com/AstralDynamics/AstralDynamics.github.io/wiki/Authoring-with-Prose.io
