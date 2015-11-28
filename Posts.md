@@ -1,8 +1,7 @@
-# Posts
 This is a guide to creating and editing posts.
 
 ## Web Based
-You can write your posts locally and then push them with Git, or you can write them in your browser using [prose.io][1]. Click here for the alternate version of this guide, using prose.io.
+You can write your posts locally and then push them with Git, or you can write them in your browser using [prose.io][1]. There's an [alternate version][2] of this guide, using prose.io.
 
 ## Creating a Post
 Posts can be found in the `_posts` directory and must have a specific file name in order to ensures that they will also be sorted chronologically when sorted alphabetically.
@@ -26,3 +25,4 @@ This lets jekyll know the proper title and that it should use the `post` templat
 
 
 [1]: http://prose.io
+[2]: https://github.com/AstralDynamics/AstralDynamics.github.io/wiki/Authoring-with-Prose.io
