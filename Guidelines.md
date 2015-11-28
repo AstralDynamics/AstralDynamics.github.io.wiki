@@ -46,7 +46,18 @@ highlighted code blocks
 
 There's a lot more that it adds, all [described on the syntax page][3].
 
+## Images & Multimedia
+If you want to use non-text content within a post or page, reference the following table.
+
+| Type | Site | Guide |
+| ---- | ---- | ----- |
+| Images | [imgur][4] | Click upload at the top of the screen, then use the direct link from the sharing menu. |
+| Videos | [youtube][5] | Click share, then copy the embed HTML and paste it into your markdown document. |
+| Audio | [soundcloud][6] | Click share, then embed, then copy the HTML into your document. |
 
 [1]: http://www.hemingwayapp.com/
 [2]: http://kramdown.gettalong.org
 [3]: http://kramdown.gettalong.org/syntax.html
+[4]: https://imgur.com
+[5]: https://youtube.com
+[6]: https://soundcloud.com
