@@ -1,4 +1,3 @@
-# Practices
 Here's a list of best practices we'll follow for all content authoring regarding the site.
 
 ## Hemingway
